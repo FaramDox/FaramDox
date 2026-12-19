@@ -1,0 +1,204 @@
+{
+  "githubUsername": "FaramDox",
+  "name": "DAMAR",
+  "fullName": "Damar Adin Firdaus",
+  "role": "Frontend Developer & TRPL Student",
+  "location": "Lampung, Indonesia",
+  "website": "https://portofolio-damaradinfirdaus.vercel.app/",
+  "photo": "profile/assets/photo.jpg",
+  "photoUrl": "https://avatars.githubusercontent.com/u/245871819?s=256&v=4",
+  "accent": "red",
+  "about": [
+    {
+      "message": "Building Think and Code, an educational programming game.",
+      "date": "NOW"
+    },
+    {
+      "message": "Learning software engineering, Java, HTML/CSS and algorithms.",
+      "date": "THIS WEEK"
+    },
+    {
+      "message": "Shipped Portfolio V4 using React and Vite.",
+      "date": "RECENT"
+    },
+    {
+      "message": "Growing my skills through hands-on software projects.",
+      "date": "EARLIER"
+    }
+  ],
+  "stack": [
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Vite",
+      "icon": "vite"
+    },
+    {
+      "name": "HTML5",
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "css3"
+    },
+    {
+      "name": "Java",
+      "icon": "java"
+    },
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github"
+    },
+    {
+      "name": "VS Code",
+      "icon": "visualstudiocode"
+    },
+    {
+      "name": "Figma",
+      "icon": "figma"
+    },
+    {
+      "name": "Canva",
+      "icon": "canva"
+    },
+    {
+      "name": "XAMPP",
+      "icon": "xampp"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Portfolio V4",
+      "slug": "Portofolio-damaradinfirdaus_V4",
+      "url": "https://github.com/FaramDox/Portofolio-damaradinfirdaus_V4",
+      "description": "Modern personal portfolio built with React, Vite and responsive custom CSS.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Vite",
+        "CSS"
+      ]
+    },
+    {
+      "name": "Portfolio V3",
+      "slug": "Portofolio-DamarAdinFirdaus-V3",
+      "url": "https://github.com/FaramDox/Portofolio-DamarAdinFirdaus-V3",
+      "description": "Cyberpunk-inspired portfolio made with native HTML, CSS and JavaScript.",
+      "language": "HTML",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Canvas"
+      ]
+    },
+    {
+      "name": "FaramDox README",
+      "slug": "FaramDox",
+      "url": "https://github.com/FaramDox/FaramDox",
+      "description": "Personal GitHub profile README with my introduction, learning path and links.",
+      "language": "Markdown",
+      "tags": [
+        "Markdown",
+        "GitHub",
+        "Profile"
+      ]
+    },
+    {
+      "name": "More Repositories",
+      "slug": "?tab=repositories",
+      "url": "https://github.com/FaramDox?tab=repositories",
+      "description": "Explore my other public repositories, coding experiments and learning projects.",
+      "language": "Other",
+      "tags": [
+        "GitHub",
+        "Projects",
+        "Explore"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/faramdox.dev/",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/FaramDox",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/damaradinfirdaus/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:mradinfirdaus@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "sampleData": {
+    "metrics": {
+      "commits": 312,
+      "pullRequests": 22,
+      "issues": 18,
+      "stars": 36,
+      "repositories": 13,
+      "followers": 2
+    },
+    "languages": [
+      {
+        "name": "JavaScript",
+        "percent": 38,
+        "color": "#E9B949"
+      },
+      {
+        "name": "HTML",
+        "percent": 24,
+        "color": "#E66A3B"
+      },
+      {
+        "name": "CSS",
+        "percent": 18,
+        "color": "#5A8DEE"
+      },
+      {
+        "name": "Java",
+        "percent": 12,
+        "color": "#E76F51"
+      },
+      {
+        "name": "PHP",
+        "percent": 8,
+        "color": "#777BB4"
+      }
+    ]
+  }
+}
