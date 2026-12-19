@@ -1,0 +1,194 @@
+{
+  "username": "FaramDox",
+  "name": "DAMARADF",
+  "role": "Frontend Developer & Software Engineering Student",
+  "location": "Lampung, Indonesia",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "x": 0.095,
+    "y": 0.052,
+    "size": 0.74
+  },
+  "about": [
+    {
+      "label": "Currently building",
+      "message": "Developing Think and Code, an educational programming game to make learning coding more interactive.",
+      "date": "now"
+    },
+    {
+      "label": "Currently learning",
+      "message": "Exploring software engineering, Java, web development, database management, and algorithmic logic.",
+      "date": "now"
+    },
+    {
+      "label": "Recently shipped",
+      "message": "Building and improving personal portfolio websites using React, Vite, HTML, CSS, and JavaScript.",
+      "date": "recently"
+    },
+    {
+      "label": "Started",
+      "message": "Began my programming and software development journey in 2024.",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "HTML5",
+      "icon": [
+        "html5"
+      ]
+    },
+    {
+      "name": "CSS3",
+      "icon": [
+        "css3",
+        "css"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "icon": [
+        "javascript"
+      ]
+    },
+    {
+      "name": "React",
+      "icon": [
+        "react"
+      ]
+    },
+    {
+      "name": "Vite",
+      "icon": [
+        "vite"
+      ]
+    },
+    {
+      "name": "Java",
+      "icon": [
+        "openjdk",
+        "java"
+      ]
+    },
+    {
+      "name": "PHP",
+      "icon": [
+        "php"
+      ]
+    },
+    {
+      "name": "MySQL",
+      "icon": [
+        "mysql"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "icon": [
+        "nodedotjs"
+      ]
+    },
+    {
+      "name": "Tailwind CSS",
+      "icon": [
+        "tailwindcss"
+      ]
+    },
+    {
+      "name": "Git",
+      "icon": [
+        "git"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "icon": [
+        "github"
+      ]
+    },
+    {
+      "name": "VS Code",
+      "icon": [
+        "visualstudiocode",
+        "line:code"
+      ]
+    },
+    {
+      "name": "XAMPP",
+      "icon": [
+        "xampp"
+      ]
+    },
+    {
+      "name": "Flowgorithm",
+      "icon": [
+        "line:flowchart"
+      ]
+    },
+    {
+      "name": "Canva",
+      "icon": [
+        "canva"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Sistem Informasi Klinik Polinela",
+      "description": "A web-based clinic information system designed to simplify access to healthcare services, doctor schedules, medical information, and appointment bookings at Politeknik Negeri Lampung.",
+      "repo": "",
+      "language": "",
+      "tags": [
+        "Web App",
+        "Healthcare",
+        "Clinic System"
+      ],
+      "url": ""
+    },
+    {
+      "name": "Think and Code",
+      "description": "An educational programming game designed to make learning programming concepts more interactive and enjoyable.",
+      "repo": "",
+      "language": "",
+      "tags": [
+        "Game",
+        "Education",
+        "Programming"
+      ],
+      "url": ""
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "icon": [
+        "instagram",
+        "line:instagram"
+      ],
+      "url": "https://www.instagram.com/faramdox.dev/"
+    },
+    {
+      "name": "GitHub",
+      "icon": [
+        "github"
+      ],
+      "url": "https://github.com/FaramDox"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": [
+        "linkedin",
+        "line:linkedin"
+      ],
+      "url": "https://www.linkedin.com/in/damaradinfirdaus/"
+    },
+    {
+      "name": "Email",
+      "icon": [
+        "gmail",
+        "line:mail"
+      ],
+      "url": "mailto:mradinfirdaus@gmail.com"
+    }
+  ]
+}

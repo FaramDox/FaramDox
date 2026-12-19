@@ -1,0 +1,107 @@
+{
+  "rows": [
+    [
+      {
+        "id": "header",
+        "width": "100%",
+        "alt": "DAMARADF, Frontend Developer & Software Engineering Student, Lampung, Indonesia. Photo and name drawn as a grid of squares like a contribution graph.",
+        "href": null
+      }
+    ],
+    [
+      {
+        "id": "about",
+        "width": "100%",
+        "alt": "git log --graph of recent activity: Currently building: Developing Think and Code, an educational programming game to make learning coding more interactive. Currently learning: Exploring software engineering, Java, web development, database management, and algorithmic logic. Recently shipped: Building and improving personal portfolio websites using React, Vite, HTML, CSS, and JavaScript. Started: Began my programming and software development journey in 2024.",
+        "href": null
+      }
+    ],
+    [
+      {
+        "id": "stack",
+        "width": "100%",
+        "alt": "Tech stack: HTML5, CSS3, JavaScript, React, Vite, Java, PHP, MySQL, Node.js, Tailwind CSS, Git, GitHub, VS Code, XAMPP, Flowgorithm, Canva.",
+        "href": null
+      }
+    ],
+    [
+      {
+        "id": "stats",
+        "width": "49%",
+        "alt": "GitHub stats (sample data): 412 commits, 18 PRs, 6 issues, 9 stars, 14 repos.",
+        "href": null
+      },
+      {
+        "id": "languages",
+        "width": "49%",
+        "alt": "Languages (sample data): JavaScript 38%, CSS 24%, HTML 21%, PHP 12%, Other 5%.",
+        "href": null
+      }
+    ],
+    [
+      {
+        "id": "streak",
+        "width": "100%",
+        "alt": "Contribution streak (sample data): Total contributions 980, Dec 14, 2025 - Dec 19, 2026. Current streak 5 days, Dec 15, 2026 - Dec 19, 2026. Longest streak 18 days, Jun 10, 2026 - Jun 27, 2026.",
+        "href": null
+      }
+    ],
+    [
+      {
+        "id": "projects-title",
+        "width": "100%",
+        "alt": "Projects: Sistem Informasi Klinik Polinela, Think and Code.",
+        "href": null
+      }
+    ],
+    [
+      {
+        "id": "project-1",
+        "width": "49%",
+        "alt": "Sistem Informasi Klinik Polinela: A web-based clinic information system designed to simplify access to healthcare services, doctor schedules, medical information, and appointment bookings at Politeknik Negeri Lampung. Tags: Web App, Healthcare, Clinic System.",
+        "href": "https://github.com/FaramDox?tab=repositories"
+      },
+      {
+        "id": "project-2",
+        "width": "49%",
+        "alt": "Think and Code: An educational programming game designed to make learning programming concepts more interactive and enjoyable. Tags: Game, Education, Programming.",
+        "href": "https://github.com/FaramDox?tab=repositories"
+      }
+    ],
+    [
+      {
+        "id": "link-instagram",
+        "width": "23%",
+        "alt": "Instagram link button",
+        "href": "https://www.instagram.com/faramdox.dev/"
+      },
+      {
+        "id": "link-github",
+        "width": "23%",
+        "alt": "GitHub link button",
+        "href": "https://github.com/FaramDox"
+      },
+      {
+        "id": "link-linkedin",
+        "width": "23%",
+        "alt": "LinkedIn link button",
+        "href": "https://www.linkedin.com/in/damaradinfirdaus/"
+      },
+      {
+        "id": "link-email",
+        "width": "23%",
+        "alt": "Email link button",
+        "href": "mailto:mradinfirdaus@gmail.com"
+      }
+    ],
+    [
+      {
+        "id": "footer",
+        "width": "100%",
+        "alt": "git push origin main: Everything up-to-date.",
+        "href": null
+      }
+    ]
+  ],
+  "sample": true
+}

@@ -1,0 +1,17 @@
+{
+  "name": "faramdox-profile",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "build": "npm run fetch && npm run render"
+  },
+  "dependencies": {
+    "sharp": "0.33.5",
+    "simple-icons": "13.0.0",
+    "subset-font": "2.4.0"
+  }
+}
